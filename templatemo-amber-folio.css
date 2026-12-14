@@ -1101,9 +1101,9 @@ footer {
 }
 
 @media (max-width: 480px) {
-  .hero-title {
+  /* .hero-title {
     font-size: 3.2rem;
-  }
+  } */
 
   .coverflow-container {
     height: clamp(250px, 38vh, 320px);
