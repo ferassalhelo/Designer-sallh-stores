@@ -373,7 +373,7 @@ nav {
 }
 
 .hero-subtitle {
-  /* font-size: clamp(1rem, 2vw, 1.3rem); */
+  font-size: clamp(1.3rem, 2vw, 1.3rem);
   color: var(--text-gray);
   margin-bottom: 40px;
   font-weight: 300;

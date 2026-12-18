@@ -150,26 +150,26 @@ class PhotoCoverflow {
       if (offset === 0) {
         // Center item
         translateZ = 100;
-        scale = 1.1;
+        scale = 1.3;
       } else if (Math.abs(offset) === 1) {
         translateZ = 0;
         rotateY = offset * -40;
-        scale = 0.85;
+        scale = 0.95;
         opacity = 0.7;
       } else if (Math.abs(offset) === 2) {
         translateZ = -100;
         rotateY = offset * -50;
-        scale = 0.7;
+        scale = 0.8;
         opacity = 0.5;
       } else if (Math.abs(offset) === 3) {
         translateZ = -150;
         rotateY = offset * -60;
-        scale = 0.6;
+        scale = 0.7;
         opacity = 0.3;
       } else {
         translateZ = -200;
         rotateY = offset * -70;
-        scale = 0.5;
+        scale = 0.6;
         opacity = 0.2;
       }
 
